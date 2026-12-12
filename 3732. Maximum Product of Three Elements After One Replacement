@@ -1,0 +1,15 @@
+class Solution {
+    public long maxProduct(int[] nums) {
+        int max1=0,max2=0;
+        for(int x:nums){
+            x=Math.abs(x);
+            if(x>max1){
+                max2=max1;
+                max1=x;
+            }else if(x>max2){
+                max2=x;
+            }
+        }
+        return (long)max1*max2*100000;
+    }
+}
